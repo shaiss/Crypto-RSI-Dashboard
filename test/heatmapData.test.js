@@ -18,10 +18,10 @@ function get(app, path, headers = {}) {
 const base = { apiAccessMiddleware: (req, res, next) => next(), vercelRequestMiddleware: (req, res, next) => next() };
 
 describe('GET /api/heatmap-data', () => {
-  let heatmapGuard;
+  let heatmapDataGuard;
 
   beforeEach(() => {
-    heatmapGuard = createHeatmapDataGuard();
+    heatmapDataGuard = createHeatmapDataGuard();
   });
 
   it('returns token RSI points', async () => {
